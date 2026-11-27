@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 510" width="1064" height="510" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker></defs>
+  <rect width="1064" height="510" rx="14" fill="#ffffff"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#1f2933">Reference implementation: one bookstore, two paths</text>
+  <text x="32" y="72" font-size="15" fill="#52606d">The same scripted agent and the same MCP wrapper, with and without the gateway in front of both.</text>
+  <rect x="24" y="240.0" width="100" height="76" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="74.0" y="273" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">Agent</text>
+  <text x="74.0" y="293" font-size="12.5" fill="#52606d" text-anchor="middle">scripted client</text>
+  <line x1="128" y1="278" x2="144" y2="278" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="148" y="202.0" width="210" height="152" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+  <text x="253.0" y="230.0" font-size="14" font-weight="700" fill="#166534" text-anchor="middle" letter-spacing="0.06em">MCP HOP</text>
+  <rect x="162" y="244.0" width="182" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="176" y="262.0" font-size="14" font-weight="700" fill="#1f2933">Identity</text>
+  <text x="176" y="278.0" font-size="12" fill="#52606d">a token per agent</text>
+  <rect x="162" y="294.0" width="182" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="176" y="312.0" font-size="14" font-weight="700" fill="#1f2933">Pinned tools</text>
+  <text x="176" y="328.0" font-size="12" fill="#52606d">approved wording only</text>
+  <line x1="362" y1="278" x2="378" y2="278" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="382" y="236.0" width="132" height="84" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+  <text x="448.0" y="263" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">MCP wrapper</text>
+  <text x="448.0" y="283" font-size="12.5" fill="#52606d" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">get_book</text>
+  <text x="448.0" y="303" font-size="12.5" fill="#52606d" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">place_order</text>
+  <line x1="518" y1="278" x2="534" y2="278" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="538" y="152.0" width="252" height="252" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+  <text x="664.0" y="180.0" font-size="14" font-weight="700" fill="#166534" text-anchor="middle" letter-spacing="0.06em">API HOP</text>
+  <rect x="552" y="194.0" width="224" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="566" y="212.0" font-size="14" font-weight="700" fill="#1f2933">Read cache</text>
+  <text x="566" y="228.0" font-size="12" fill="#52606d">repeated reads absorbed</text>
+  <rect x="552" y="244.0" width="224" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="566" y="262.0" font-size="14" font-weight="700" fill="#1f2933">Intent key</text>
+  <text x="566" y="278.0" font-size="12" fill="#52606d">one intent, one write</text>
+  <rect x="552" y="294.0" width="224" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="566" y="312.0" font-size="14" font-weight="700" fill="#1f2933">Version check</text>
+  <text x="566" y="328.0" font-size="12" fill="#52606d">a write carries its read</text>
+  <rect x="552" y="344.0" width="224" height="42" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <text x="566" y="362.0" font-size="14" font-weight="700" fill="#1f2933">Approval policy</text>
+  <text x="566" y="378.0" font-size="12" fill="#52606d">large orders wait for a person</text>
+  <line x1="794" y1="278" x2="810" y2="278" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="814" y="236.0" width="128" height="84" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="878.0" y="263" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">Bookstore API</text>
+  <text x="878.0" y="283" font-size="12.5" fill="#52606d" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">GET /books/:id</text>
+  <text x="878.0" y="303" font-size="12.5" fill="#52606d" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">POST /orders</text>
+  <line x1="946" y1="278" x2="958" y2="278" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M962,246 a46,10 0 0,0 92,0 v62 a46,10 0 0,1 -92,0 z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <ellipse cx="1008" cy="246" rx="46" ry="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="1008" y="284" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle">Orders</text>
+  <text x="1008" y="301" font-size="11" fill="#616e7c" text-anchor="middle">system of record</text>
+  <path d="M253,202.0 V130.0 H664 V152.0" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <rect x="386" y="116.0" width="144" height="28" rx="14" fill="#15803d"/>
+  <text x="458" y="135.0" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.05em">ONE GATEWAY</text>
+  <path d="M74,316.0 V428.0 Q74,440.0 86,440.0 H412 Q424,440.0 424,428.0 V324.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#o)"/>
+  <path d="M472,320.0 V428.0 Q472,440.0 484,440.0 H866 Q878,440.0 878,428.0 V324.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#o)"/>
+  <rect x="602" y="427.0" width="124" height="26" rx="13" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="664" y="445.0" font-size="13.5" font-weight="700" fill="#9a3412" text-anchor="middle">Wrapper only</text>
+  <text x="32" y="492" font-size="13" fill="#616e7c">github.com/prasadgopi/agent-contract-layer</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+  </defs>
+  <rect width="1000" height="540" rx="14" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2933">Same input. Two kinds of caller.</text>
+
+  <!-- PROGRAM -->
+  <rect x="20" y="62" width="460" height="370" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="40" y="92" font-size="15" font-weight="700" fill="#1d4ed8">PROGRAM: the decision is written in code</text>
+  <g font-size="12" font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="40" y="134" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#52606d" text-anchor="start">Run 1</text>
+    <rect x="96" y="112" width="112" height="32" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/><text x="152" y="133" fill="#1f2933">same input</text>
+    <line x1="208" y1="128" x2="236" y2="128" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="238" y="112" width="124" height="32" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/><text x="300" y="133" fill="#1e3a8a">create_order</text>
+    <text x="40" y="190" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#52606d" text-anchor="start">Run 2</text>
+    <rect x="96" y="168" width="112" height="32" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/><text x="152" y="189" fill="#1f2933">same input</text>
+    <line x1="208" y1="184" x2="236" y2="184" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="238" y="168" width="124" height="32" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/><text x="300" y="189" fill="#1e3a8a">create_order</text>
+    <text x="40" y="246" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#52606d" text-anchor="start">Run 3</text>
+    <rect x="96" y="224" width="112" height="32" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/><text x="152" y="245" fill="#1f2933">same input</text>
+    <line x1="208" y1="240" x2="236" y2="240" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="238" y="224" width="124" height="32" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/><text x="300" y="245" fill="#1e3a8a">create_order</text>
+    <rect x="96" y="290" width="112" height="32" rx="16" fill="#ffffff" stroke="#9aa5b1" stroke-dasharray="4 3"/><text x="152" y="311" fill="#52606d">other input</text>
+    <line x1="208" y1="306" x2="236" y2="306" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="238" y="290" width="124" height="32" rx="16" fill="#ffffff" stroke="#9aa5b1" stroke-dasharray="4 3"/><text x="300" y="311" fill="#52606d">update_order</text>
+  </g>
+  <g font-size="12.5" font-weight="600">
+    <text x="376" y="189" fill="#1d4ed8">identical</text>
+    <text x="376" y="311" fill="#52606d">known branch</text>
+  </g>
+  <line x1="40" y1="346" x2="460" y2="346" stroke="#bfdbfe"/>
+  <text x="40" y="374" font-size="14" fill="#1f2933" font-family="ui-monospace,Menlo,Consolas,monospace">decision = f(input, code)</text>
+  <text x="40" y="408" font-size="16" font-weight="700" fill="#1d4ed8">Test once: the decision is known</text>
+
+  <!-- AGENT -->
+  <rect x="520" y="62" width="460" height="370" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="540" y="92" font-size="15" font-weight="700" fill="#c2410c">AGENT: the decision is computed, not written</text>
+  <g font-size="12" font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+    <rect x="540" y="198" width="112" height="32" rx="16" fill="#ffffff" stroke="#c2410c" stroke-width="1.6"/><text x="596" y="219" fill="#1f2933">same input</text>
+    <path d="M652,214 C680,214 676,128 700,128" fill="none" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M652,214 C680,214 676,184 700,184" fill="none" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M652,214 C680,214 676,240 700,240" fill="none" stroke="#52606d" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M652,214 C680,214 676,306 700,306" fill="none" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a)"/>
+    <rect x="702" y="112" width="140" height="32" rx="16" fill="#ffffff" stroke="#9aa5b1"/><text x="772" y="133" fill="#1f2933">create_order</text>
+    <rect x="702" y="168" width="140" height="32" rx="16" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="772" y="189" fill="#9b1c1c">create_order ×2</text>
+    <rect x="702" y="224" width="140" height="32" rx="16" fill="#fff4e5" stroke="#c2410c" stroke-width="2"/><text x="772" y="245" fill="#9a3412">update_order</text>
+    <rect x="702" y="290" width="140" height="32" rx="16" fill="#ffffff" stroke="#9aa5b1" stroke-dasharray="4 3"/><text x="772" y="311" fill="#52606d">…</text>
+  </g>
+  <g font-size="12.5" font-weight="600">
+    <text x="854" y="133" fill="#15803d">intended</text>
+    <text x="854" y="183" fill="#c0392b">retry rebuilt,</text>
+    <text x="854" y="198" fill="#c0392b">new key: 2 orders</text>
+    <text x="854" y="239" fill="#c2410c">"reorder" read</text>
+    <text x="854" y="254" fill="#c2410c">as "change"</text>
+    <text x="854" y="304" fill="#616e7c">not written</text>
+    <text x="854" y="319" fill="#616e7c">anywhere</text>
+  </g>
+  <line x1="540" y1="346" x2="960" y2="346" stroke="#fed7aa"/>
+  <text x="540" y="374" font-size="14" fill="#1f2933" font-family="ui-monospace,Menlo,Consolas,monospace">decision ~ model, context, wording</text>
+  <text x="540" y="408" font-size="16" font-weight="700" fill="#c2410c">Test once: one run, one wording</text>
+
+  <text x="30" y="460" font-size="12.5" fill="#616e7c">Agent paths are illustrative, not measured. Related measurements, retrieved 2026-11-25:</text>
+  <text x="30" y="480" font-size="12.5" fill="#616e7c">· Identical inputs at temperature 0.7: 2.3–4.2 distinct action sequences per 10 runs; at temperature 0, two of four</text>
+  <text x="30" y="498" font-size="12.5" fill="#616e7c">   models gave one sequence (Mehta 2026, arxiv.org/abs/2602.11619).</text>
+  <text x="30" y="518" font-size="12.5" fill="#616e7c">· Same task, agent at T=0, simulated user at T=1: gpt-4o passed 61.2% of retail tasks on one try, under 25% on all eight (tau-bench, arxiv.org/abs/2406.12045).</text>
+</svg>

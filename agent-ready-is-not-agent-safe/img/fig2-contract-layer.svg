@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 660" width="1090" height="660" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+  <rect width="1090" height="660" rx="14" fill="#ffffff"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#1f2933">Proposed solution: one gateway, both hops</text>
+  <text x="32" y="72" font-size="15" fill="#52606d">MCP servers sit behind the same gateway as the API, so every agent call passes it twice.</text>
+  <rect x="24" y="322.0" width="100" height="76" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="74.0" y="355" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">Agent</text>
+  <text x="74.0" y="375" font-size="12.5" fill="#616e7c" text-anchor="middle">computes calls</text>
+  <line x1="128" y1="360" x2="144" y2="360" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="148" y="224.0" width="250" height="272" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+  <text x="273.0" y="254.0" font-size="14" font-weight="700" fill="#166534" text-anchor="middle" letter-spacing="0.06em">MCP HOP</text>
+  <rect x="162" y="270.0" width="222" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="184" cy="293.0" r="11" fill="#15803d"/>
+  <text x="184" y="298.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="204" y="290.0" font-size="14" font-weight="700" fill="#1f2933">Sole path</text>
+  <text x="204" y="307.0" font-size="12" fill="#52606d">the only door to your tools</text>
+  <rect x="162" y="324.0" width="222" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="184" cy="347.0" r="11" fill="#15803d"/>
+  <text x="184" y="352.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="204" y="344.0" font-size="14" font-weight="700" fill="#1f2933">Identity per action</text>
+  <text x="204" y="361.0" font-size="12" fill="#52606d">which agent, for whom</text>
+  <rect x="162" y="378.0" width="222" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="184" cy="401.0" r="11" fill="#15803d"/>
+  <text x="184" y="406.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="204" y="398.0" font-size="14" font-weight="700" fill="#1f2933">Pinned tool contract</text>
+  <text x="204" y="415.0" font-size="12" fill="#52606d">approved wording only</text>
+  <rect x="162" y="432.0" width="222" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="184" cy="455.0" r="11" fill="#15803d"/>
+  <text x="184" y="460.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="204" y="452.0" font-size="14" font-weight="700" fill="#1f2933">Budget</text>
+  <text x="204" y="469.0" font-size="12" fill="#52606d">a ceiling per agent or trace</text>
+  <text x="273.0" y="518.0" font-size="12.5" font-style="italic" fill="#166534" text-anchor="middle">sees each tool and its arguments</text>
+  <line x1="402" y1="360" x2="418" y2="360" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="422" y="318.0" width="124" height="84" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+  <text x="484.0" y="355" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">MCP servers</text>
+  <text x="484.0" y="375" font-size="12.5" fill="#616e7c" text-anchor="middle">that you host</text>
+  <text x="484" y="428" font-size="11.5" fill="#616e7c" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">idempotentHint</text>
+  <text x="484" y="444" font-size="11.5" fill="#616e7c" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">destructiveHint</text>
+  <text x="484" y="464" font-size="12" font-style="italic" fill="#616e7c" text-anchor="middle">hints describe,</text>
+  <text x="484" y="480" font-size="12" font-style="italic" fill="#616e7c" text-anchor="middle">not enforce</text>
+  <line x1="550" y1="360" x2="566" y2="360" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="570" y="170.0" width="290" height="380" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+  <text x="715.0" y="200.0" font-size="14" font-weight="700" fill="#166534" text-anchor="middle" letter-spacing="0.06em">API HOP</text>
+  <rect x="584" y="216.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="239.0" r="11" fill="#15803d"/>
+  <text x="606" y="244.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="626" y="236.0" font-size="14" font-weight="700" fill="#1f2933">Sole path</text>
+  <text x="626" y="253.0" font-size="12" fill="#52606d">the only door to the API</text>
+  <rect x="584" y="270.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="293.0" r="11" fill="#15803d"/>
+  <text x="606" y="298.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="626" y="290.0" font-size="14" font-weight="700" fill="#1f2933">Identity per action</text>
+  <text x="626" y="307.0" font-size="12" fill="#52606d">carried from the MCP hop</text>
+  <rect x="584" y="324.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="347.0" r="11" fill="#15803d"/>
+  <text x="606" y="352.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="626" y="344.0" font-size="14" font-weight="700" fill="#1f2933">One intent, one write</text>
+  <text x="626" y="361.0" font-size="12" fill="#52606d">one key across retries and re-issues</text>
+  <rect x="584" y="378.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="401.0" r="11" fill="#15803d"/>
+  <text x="606" y="406.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="626" y="398.0" font-size="14" font-weight="700" fill="#1f2933">Approval outside the prompt</text>
+  <text x="626" y="415.0" font-size="12" fill="#52606d">risky writes wait for a person</text>
+  <rect x="584" y="432.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="455.0" r="11" fill="#15803d"/>
+  <text x="606" y="460.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+  <text x="626" y="452.0" font-size="14" font-weight="700" fill="#1f2933">A stale read cannot write</text>
+  <text x="626" y="469.0" font-size="12" fill="#52606d">each write carries the version read</text>
+  <rect x="584" y="486.0" width="262" height="46" rx="8" fill="#ffffff" stroke="#86efac"/>
+  <circle cx="606" cy="509.0" r="11" fill="#15803d"/>
+  <text x="606" y="514.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+  <text x="626" y="506.0" font-size="14" font-weight="700" fill="#1f2933">Declared compensation</text>
+  <text x="626" y="523.0" font-size="12" fill="#52606d">every write declares its undo</text>
+  <text x="715.0" y="572.0" font-size="12.5" font-style="italic" fill="#166534" text-anchor="middle">sees each write, whoever wrote the MCP server</text>
+  <line x1="864" y1="360" x2="880" y2="360" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="884" y="322.0" width="84" height="76" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="926.0" y="355" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">Existing</text>
+  <text x="926.0" y="375" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">API</text>
+  <line x1="972" y1="360" x2="986" y2="360" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M992,330 a40,9 0 0,0 80,0 v60 a40,9 0 0,1 -80,0 z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <ellipse cx="1032" cy="330" rx="40" ry="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="1032" y="364" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">System</text>
+  <text x="1032" y="380" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">of record</text>
+  <path d="M273,224.0 V148.0 H715 V170.0" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <rect x="402" y="134.0" width="184" height="28" rx="14" fill="#15803d"/>
+  <text x="494" y="153.0" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.05em">ONE API GATEWAY</text>
+  <rect x="24" y="540.0" width="396" height="58" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="40" y="564.0" font-size="13" fill="#1f2933"><tspan font-weight="700">Outside the gateway:</tspan> built-in agent tools and</text>
+  <text x="40" y="583.0" font-size="13" fill="#1f2933">MCP servers you do not host. Pin those on the agent side.</text>
+  <text x="32" y="626" font-size="13" fill="#1f2933"><tspan font-style="italic">"Hints inform decisions; contracts enforce them."</tspan><tspan fill="#616e7c">  Official MCP blog (Hungerford, Morrow, Chang), 16 Mar 2026</tspan></text>
+  <text x="32" y="648" font-size="12" fill="#616e7c">Pinning per Invariant Labs (1 Apr 2025).</text>
+</svg>
